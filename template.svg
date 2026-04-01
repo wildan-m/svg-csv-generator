@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" width="340" height="220">
+  <!-- Department color bar -->
+  <rect x="0" y="0" width="340" height="44" rx="4" ry="4" fill="{{dept_color}}"/>
+
+  <!-- Company logo placeholder -->
+  <rect x="16" y="8" width="28" height="28" rx="4" ry="4" fill="#ffffff" opacity="0.9"/>
+  <text x="30" y="28" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="{{dept_color}}" text-anchor="middle">A</text>
+
+  <!-- Company name -->
+  <text x="54" y="22" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" letter-spacing="0.5">ARCHWAY</text>
+  <text x="54" y="34" font-family="Helvetica, Arial, sans-serif" font-size="7" fill="#ffffff" opacity="0.85" letter-spacing="1.5">CONSULTING</text>
+
+  <!-- Department label -->
+  <text x="324" y="28" font-family="Helvetica, Arial, sans-serif" font-size="8" fill="#ffffff" opacity="0.8" text-anchor="end">{{department}}</text>
+
+  <!-- Employee name -->
+  <text x="20" y="78" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1a1a2e">{{name}}</text>
+
+  <!-- Job title -->
+  <text x="20" y="96" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#555555">{{title}}</text>
+
+  <!-- Divider line -->
+  <line x1="20" y1="110" x2="320" y2="110" stroke="#e0e0e0" stroke-width="0.5"/>
+
+  <!-- Contact info -->
+  <text x="20" y="132" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#333333">{{email}}</text>
+  <text x="20" y="148" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#333333">{{phone}}</text>
+
+  <!-- Seniority indicator track -->
+  <rect x="20" y="174" width="160" height="3" rx="1.5" ry="1.5" fill="#e8e8e8"/>
+  <circle cx="{{marker_x}}" cy="175.5" r="5" fill="{{dept_color}}" opacity="0.85"/>
+
+  <!-- Seniority labels -->
+  <text x="20" y="194" font-family="Helvetica, Arial, sans-serif" font-size="6" fill="#999999">Junior</text>
+  <text x="172" y="194" font-family="Helvetica, Arial, sans-serif" font-size="6" fill="#999999" text-anchor="end">Principal</text>
+
+  <!-- Bottom accent -->
+  <rect x="0" y="214" width="340" height="6" rx="0" ry="0" fill="{{dept_color}}" opacity="0.15"/>
+</svg>
